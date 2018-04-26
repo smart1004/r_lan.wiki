@@ -1,5 +1,11 @@
 
 dummy  in r  
+
+Conversion between Factor and Dummies in R  @@@@@
+https://www.r-bloggers.com/conversion-between-factor-and-dummies-in-r/   
+
+
+
 https://amunategui.github.io/dummyVar-Walkthrough/  
 
 
