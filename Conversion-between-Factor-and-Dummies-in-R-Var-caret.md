@@ -1,7 +1,7 @@
 
 dummy  in r  
 
-Conversion between Factor and Dummies in R  @@@@@
+Conversion between Factor and Dummies in R  @@@@@    
 https://www.r-bloggers.com/conversion-between-factor-and-dummies-in-r/   
 
 
