@@ -1,0 +1,25 @@
+
+Example of unit testing R code with testthat   
+https://katherinemwood.github.io/post/testthat/   
+
+----------------------------- 소스코드 내용 -----
+#https://katherinemwood.github.io/post/testthat/
+
+# testing_data <- data.frame('letters'=c('a', 'b', 'c', 'd'),
+#                            'numbers'=seq(1, 4))
+# print(testing_data)
+
+library(testthat) 
+
+source("testing_data.R")
+
+context('testing data integrity')
+
+test_that('data dimensions correct', {
+    expect_equal(ncol(testing_data), 2)
+    expect_equal(nrow(testing_data), 4)
+})
+
+
+# test_file('test_dummy.R') #
+-----------------------------
