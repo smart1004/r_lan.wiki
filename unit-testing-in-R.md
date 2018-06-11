@@ -2,6 +2,10 @@
 Example of unit testing R code with testthat   
 https://katherinemwood.github.io/post/testthat/   
 
+
+https://github.com/r-lib/testthat/blob/master/tests/testthat/test-expect-output.R   
+
+
 ----------------------------- 소스코드 내용 -----
 #https://katherinemwood.github.io/post/testthat/
 
