@@ -1,5 +1,9 @@
 strptime   
 시간데이터    
+
+milliseconds    
+https://stackoverflow.com/questions/22037657/milliseconds-in-posixct-class    
+
 https://statkclee.github.io/data-science/ds-date-basics.html   
 
 
