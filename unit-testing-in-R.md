@@ -4,6 +4,7 @@ https://katherinemwood.github.io/post/testthat/
 
 
 https://github.com/r-lib/testthat/blob/master/tests/testthat/test-expect-output.R   
+http://r-pkgs.had.co.nz/tests.html
 
 
 ----------------------------- 소스코드 내용 -----
