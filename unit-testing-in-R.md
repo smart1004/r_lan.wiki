@@ -8,6 +8,9 @@ https://katherinemwood.github.io/post/testthat/
 https://github.com/r-lib/testthat/blob/master/tests/testthat/test-expect-output.R   
 http://r-pkgs.had.co.nz/tests.html
 
+How to write a testthat unit test for a function that returns a data frame    
+https://stackoverflow.com/questions/29282994/how-to-write-a-testthat-unit-test-for-a-function-that-returns-a-data-frame/30223742  
+
 
 ----------------------------- 소스코드 내용 -----
 #https://katherinemwood.github.io/post/testthat/
