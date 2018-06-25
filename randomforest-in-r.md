@@ -9,7 +9,9 @@ https://stats.stackexchange.com/questions/226109/how-does-predict-randomforest-e
 https://www.rdocumentation.org/packages/randomForest/versions/4.6-14/topics/predict.randomForest   
 
 
-한글   
+한글  
+https://blog.naver.com/brink0/221293801159  
+ 
 https://blog.naver.com/shr2143/221253387579   
 
 https://blog.naver.com/liberty264/221093906518  
