@@ -10,4 +10,6 @@ https://www.rdocumentation.org/packages/randomForest/versions/4.6-14/topics/pred
 
 
 한글   
+https://blog.naver.com/liberty264/221093906518  
+
 https://blog.naver.com/liberty264/221094791273   
