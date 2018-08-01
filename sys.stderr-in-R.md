@@ -1,3 +1,8 @@
+★★★★   
+https://cran.r-project.org/web/packages/tryCatchLog/vignettes/tryCatchLog-intro.html   
+
+
+@@@@@@@@@@@@@@
 sys.stderr in R   
 
 https://stackoverflow.com/questions/1109017/how-do-you-print-to-stderr-in-r   
