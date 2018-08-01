@@ -19,3 +19,6 @@ age <- 50
 
 v(name, age)
 # your name: ko  your age: 50
+
+
+http://www.win-vector.com/blog/2012/10/error-handling-in-r/
