@@ -22,3 +22,8 @@ v(name, age)
 
 
 http://www.win-vector.com/blog/2012/10/error-handling-in-r/
+
+
+@@ tryCatchLog   
+https://cran.r-project.org/web/packages/tryCatchLog/vignettes/tryCatchLog-intro.html   
+
