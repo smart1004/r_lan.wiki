@@ -10,3 +10,12 @@ https://www.gastonsanchez.com/r4strings/formatting.html
 cat(my_string, "with R", sep=" =) ")   
 #> programming with data is fun =) with R
 
+
+#v <- function(...) cat(sprintf(...), sep='', file=stderr())   
+v <- function(name, age) cat(sprintf("your name: %s  your age: %d\n", name, age), sep='', file=stderr())   
+
+name <- "ko" 
+age <- 50
+
+v(name, age)
+# your name: ko  your age: 50
