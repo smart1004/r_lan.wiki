@@ -1,6 +1,9 @@
 ★★★★   
 https://cran.r-project.org/web/packages/tryCatchLog/vignettes/tryCatchLog-intro.html   
 
+https://stackoverflow.com/questions/39964040/r-catch-errors-and-continue-execution-after-logging-the-stacktrace-no-tracebac   
+
+
 -------
 ## tryCatchLog Best Practices
 Easiest way to add logging of all conditions
